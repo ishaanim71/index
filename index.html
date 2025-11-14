@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Book stuff</title>
+    <style>
+        /*this is styling for h1 tag*/
+        h1 {
+            color: white;
+            font-size: 50px;
+             font-family:  'Courier New', Courier, monospace;
+        }
+
+        body {
+            /*this is styling for body*/
+            background-color: rgb(181, 24, 18)
+            
+        }
+
+        header,
+        nav,
+        #intro {
+            border: 6px solid white;
+        }
+        #intro {
+            font-family:  'Courier New', Courier, monospace;
+            text-align: center;
+        }
+        #main-section {
+            background-color: rgb(144, 7, 7);
+            font-family: 'Courier New', Courier, monospace;
+        }
+        #book-reviews {
+            background-color: rgb(144, 7, 7);
+        }
+        #videos {
+            background-color: rgb(144, 7, 7);
+        }
+        #bestsellers {
+            background-color: rgb(144, 7, 7);
+             color:white;
+             font-family: 'Courier New', Courier, monospace;
+        }
+        button{
+            background-color:black ;
+            color: white;
+            font-size: 20px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 500;
+        }
+        #main-section{
+            padding: 5px;
+            font-size: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h1{
+            margin: 30px; ;
+        }
+        .teacher-info{
+            border-radius: 5px;
+            margin: 10px;
+            width: 400px; 
+            box-shadow: 2px 2px 5px grey;
+
+        }
+        ul{
+            list-style-type: none;
+        }
+        li a{
+            text-decoration: none;
+            color:white;
+            font-size: 20px;
+             font-family: 'Courier New', Courier, monospace;
+             font-weight: 600;
+        }
+        li a:hover{
+           
+            color: rgb(135, 118, 221);
+        }
+        p{
+          font-size: 20px;  
+        }
+    </style>
+</head>
+
+<body>
+    <div class="grid container">
+        <header>
+            <!--Heading-->
+
+            <h1>
+
+                Book stuff
+
+            </h1>
+            <img src="https://png.pngtree.com/png-clipart/20221027/original/pngtree-book-stack-multiple-cartoon-hand-drawn-png-image_8735017.png"
+                width="300" height="300">
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="https://openlibrary.org/">reading resources</a></li>
+                <li><a href="#">contact us</a></li>
+            </ul>
+        </nav>
+        <div id="intro">
+            <!--Intro-->
+
+            <h2>Welcome to the Book stuff website </h2>
+
+            <p>The Book stuff website is an online community of book readers.</p>
+        </div>
+        <!--content-1-->
+        <div id="main-section">
+            <h2>Meet our teachers</h2>
+<div id ="teachers">
+    <div class = "teacher-info"> 
+    <h3>Ms. Emma</h3>
+    <img src="https://th.bing.com/th/id/R.4755175460972d668ed9c0e23fcdc68f?rik=4r58%2ff4xq0hUTw&riu=http%3a%2f%2fclipart-library.com%2fnewimages%2fteacher-clip-art-18.png&ehk=Sl70i5QC0REfBlIn1dQS9%2ba1RAffJe8SQOu1Lod68R0%3d&risl=&pid=ImgRaw&r=0"
+        width="300" height="350">
+    
+    
+    <p>She teaches elementary school kids. She has a bachelor's degree in Elementary education</p>
+<h3>Ms. Caroline</h3>
+<img src="https://tse2.mm.bing.net/th/id/OIP.AOC8n34RAo9wEYNj9aG80AHaH4?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" width="300"
+    height="350">
+
+<p>She teacher secondary school and high school kids. She has a <i>Master's of Arts.</i></p>
+    </div>
+</div>
+            
+
+         
+        </div>
+        <!--content-2-->
+
+        <h2>Book Review</h2>
+        <div id="book-reviews">
+            <h3>Alice in the wonderland</h3>
+
+            <p><strong>Amit: </strong> <q>I loved reading this book. A must read for everyone.</q></p>
+
+            <p><strong>Sekhar: </strong><q>I really enjoyed reading this book</q></p>
+        </div>
+        <div id="videos">
+            <h2>Related videos</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/SwPNhB57iQ4?si=Lsf5r2jDALozwFBN"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <h2>Opening time</h2>
+        <table>
+            <tr>
+                <th>monday</th>
+                <td>10pm-11pm</td>
+            </tr>
+        </table>
+        <!--Bestseller Section-->
+        <div id="bestsellers">
+            <h2>Best Sellers</h2>
+            <ol>
+                <li><b>Charlie and The Chocolate Factory</b> by <em>Roald Dahl</em><br></li>
+                <li><b>The Cat in the Hat</b> by <em>Dr Seuss</em><br></li>
+                <li><b>The Little Prince</b> by <em> Antoine de Saint</em><br>
+                </li>
+                <li><b>Where the Wild Things Are</b> by <em>Maurice Sendak</em><br>
+                </li>
+            </ol>
+        </div>
+        <footer>
+            <!--contact-info-->
+            <p>Contact Us: Mrs. Caroline</p>
+
+            <p>Phone No: +1124533</p>
+
+            <address>36th Main, Palm Street , Delhi-36035</address>
+        </footer>
+        <button>Enquiry</button>
+    </div>
+</body>
+
+</html>
